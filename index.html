@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>✨ My Tasks </h2>
+        <div class="input-area">
+        <input type="text" name="" id="task-input" placeholder="What needs to be done?">
+        <button class="add-button">Add</button>
+    </div>
+    <div class="task-counter" id="taskCounter">0 tasks remaining</div>
+    <ul id="taskList"></ul>
+
+   <div class="empty-state" id="emptyState">
+      🎯 Add your first task to get started!
+    </div>
+    <div class="stats" id="stats" style="display: none;">
+        <div class="stat-item">
+          <div class="stat-number" id="totalTasks">0</div>
+          <div class="stat-label">Total</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" id="completedTasks">0</div>
+          <div class="stat-label">Completed</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" id="pendingTasks">0</div>
+          <div class="stat-label">Pending</div>
+      </div>
+      
+
+    </div>
+    <div class="credit">
+        Made with ❤️ by MOHAMMAD VASIM
+      </div>
+    <script src="script.js"></script>
+</body>
+</html>
